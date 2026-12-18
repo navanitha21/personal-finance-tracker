@@ -1,0 +1,218 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f0f4f8;
+  color: #1e293b;
+}
+
+.app {
+  max-width: 1150px;
+  margin: 40px auto;
+  padding: 30px;
+}
+
+.app > h1 {
+  color: #172554;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.app > p {
+  color: #64748b;
+  margin-bottom: 35px;
+  font-size: 16px;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 35px;
+}
+
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  border-left: 5px solid #2563eb;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.09);
+}
+
+.card h3 {
+  color: #64748b;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.card h2 {
+  color: #2563eb;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.form-section,
+.history {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  margin-bottom: 28px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.form-section h2,
+.history h2 {
+  margin-bottom: 24px;
+  color: #172554;
+  font-size: 22px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+input,
+select {
+  flex: 1;
+  min-width: 150px;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 15px;
+  outline: none;
+  background: #f8fafc;
+}
+
+input:focus,
+select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+
+button {
+  padding: 13px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.history > p {
+  color: #94a3b8;
+  padding: 15px 0;
+}
+
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  transition: background 0.2s;
+}
+
+.transaction:hover {
+  background: #f8fafc;
+}
+
+.transaction .income {
+  color: #15803d;
+  font-weight: 700;
+}
+
+.transaction .expense {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+.transaction button {
+  background: #ef4444;
+  padding: 9px 15px;
+}
+
+.transaction button:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 700px) {
+  .app {
+    margin: 15px auto;
+    padding: 15px;
+  }
+
+  .app > h1 {
+    font-size: 26px;
+  }
+
+  .summary {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .card,
+  .form-section,
+  .history {
+    padding: 20px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  input,
+  select,
+  form button {
+    width: 100%;
+  }
+
+  .transaction {
+    flex-wrap: wrap;
+  }
+}
+/* Monthly Chart */
+.chart-section {
+  width: 100%;
+  overflow: hidden;
+}
+
+.chart-section h2 {
+  color: #172554;
+  margin-bottom: 25px;
+}
+
+/* Transaction Date */
+.transaction-date {
+  display: block;
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* Chart Mobile Support */
+@media (max-width: 500px) {
+  .chart-section {
+    padding: 15px;
+  }
+}
