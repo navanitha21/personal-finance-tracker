@@ -17,3 +17,7 @@ Personal Finance Tracker
 Status
 
 Project uploaded successfully to GitHub.
+
+## Project Demo Video
+
+[Watch Demo Video](https://drive.google.com/file/d/1DQ0jU6BAIk6BY1dIc8Z88jIDUproivtc/view?usp=drivesdk)
